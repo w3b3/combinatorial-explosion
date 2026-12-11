@@ -23,3 +23,20 @@ node build/verify-cdp.mjs       # drives headless Chrome over the DevTools
 `which-half.html` is the standalone preview. `build/which-half.mjs` owns the
 whole timeline; `index.html` keeps the result between the `BEGIN/END which-half`
 markers, so never edit that block by hand.
+
+## The cartoon deck
+
+`deck.html` is a ten-frame cartoon on why complexity compounds — hand-drawn
+shapes, CSS-only animation, keyboard navigable (`←` `→` `space`, `Home` `End`,
+or `#n` to link straight to a frame).
+
+```bash
+node build/deck.mjs           # regenerates deck.html from seeded doodle primitives
+node build/capture-deck.mjs   # walks all ten frames in headless Chrome over CDP,
+                              # screenshots them into docs/deck/, and checks that
+                              # none render empty
+```
+
+Every shape comes from a seeded random walk, so the wobble is deterministic:
+same seed, same picture, clean diffs. Timeline and cast live in
+`build/deck.mjs`; `deck.html` is generated and should not be edited by hand.
