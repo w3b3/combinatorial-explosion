@@ -26,6 +26,8 @@ markers, so never edit that block by hand.
 
 ## The cartoon deck
 
+Live at <https://complexity.w-b.dev/> — ten frames, no scroll, arrow keys.
+
 `deck.html` is a ten-frame cartoon on why complexity compounds — hand-drawn
 shapes, CSS-only animation, keyboard navigable (`←` `→` `space`, `Home` `End`,
 or `#n` to link straight to a frame).
@@ -40,3 +42,7 @@ node build/capture-deck.mjs   # walks all ten frames in headless Chrome over CDP
 Every shape comes from a seeded random walk, so the wobble is deterministic:
 same seed, same picture, clean diffs. Timeline and cast live in
 `build/deck.mjs`; `deck.html` is generated and should not be edited by hand.
+
+Publishing: `scp deck.html xps15:~/projects/complexity-w-b/index.html` and
+`scp docs/og.png xps15:~/projects/complexity-w-b/og.png`. The file is bind-mounted
+into the `complexity-web` container, so a copy is a deploy.
