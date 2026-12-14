@@ -680,6 +680,20 @@ const html = `<!doctype html>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title>How complexity compounds — a cartoon in ten frames</title>
 <meta name="description" content="Ten hand-drawn frames on why every extra yes/no question doubles the world you have to consider, and why the order you ask them in decides whether that world stays readable."/>
+<link rel="canonical" href="https://complexity.w-b.dev/"/>
+<meta name="theme-color" content="#f2ece0"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="w-b.dev"/>
+<meta property="og:title" content="How complexity compounds"/>
+<meta property="og:description" content="Ten hand-drawn frames on why every extra yes/no question doubles the world you have to consider."/>
+<meta property="og:url" content="https://complexity.w-b.dev/"/>
+<meta property="og:image" content="https://complexity.w-b.dev/og.png"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="How complexity compounds"/>
+<meta name="twitter:description" content="Ten hand-drawn frames on why every extra yes/no question doubles the world you have to consider."/>
+<meta name="twitter:image" content="https://complexity.w-b.dev/og.png"/>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Patrick+Hand&display=swap" rel="stylesheet">
@@ -767,7 +781,7 @@ const html = `<!doctype html>
   .dots button[aria-current="true"]{background:var(--red); border-color:var(--red)}
   .hint{
     position:fixed; left:50%; bottom:6px; transform:translateX(-50%);
-    font-family:'Patrick Hand'; font-size:14px; color:var(--mute); opacity:.85; pointer-events:none;
+    font-family:'Patrick Hand'; font-size:14px; color:var(--mute); opacity:.85;
   }
 
   @media (prefers-reduced-motion: reduce){
@@ -782,6 +796,7 @@ const html = `<!doctype html>
     .stage{margin:0 12px; aspect-ratio:16/9; min-height:0}
     .nav{padding:0 12px}
     .hint{display:none}
+  .hint a{color:var(--mute)}
   }
 </style>
 </head>
@@ -808,7 +823,7 @@ ${slideMarkup}
     <button id="next" aria-label="Next frame">→</button>
   </div>
 </div>
-<div class="hint">← → to move · #3 links straight to a frame</div>
+<div class="hint">← → to move · <a href="https://w3b3.github.io/combinatorial-explosion/">the long version, with the maths</a></div>
 
 <script>
 (() => {
