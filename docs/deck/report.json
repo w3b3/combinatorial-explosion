@@ -1,0 +1,74 @@
+{
+  "report": [
+    {
+      "frame": 1,
+      "ink": 40,
+      "counter": "01",
+      "active": "1"
+    },
+    {
+      "frame": 2,
+      "ink": 24,
+      "counter": "02",
+      "active": "2"
+    },
+    {
+      "frame": 3,
+      "ink": 33,
+      "counter": "03",
+      "active": "3"
+    },
+    {
+      "frame": 4,
+      "ink": 31,
+      "counter": "04",
+      "active": "4"
+    },
+    {
+      "frame": 5,
+      "ink": 44,
+      "counter": "05",
+      "active": "5"
+    },
+    {
+      "frame": 6,
+      "ink": 39,
+      "counter": "06",
+      "active": "6"
+    },
+    {
+      "frame": 7,
+      "ink": 144,
+      "counter": "07",
+      "active": "7"
+    },
+    {
+      "frame": 8,
+      "ink": 52,
+      "counter": "08",
+      "active": "8"
+    },
+    {
+      "frame": 9,
+      "ink": 37,
+      "counter": "09",
+      "active": "9"
+    },
+    {
+      "frame": 10,
+      "ink": 33,
+      "counter": "10",
+      "active": "10"
+    }
+  ],
+  "rm": {
+    "running": 0,
+    "frame": "5",
+    "hidden": 0
+  },
+  "narrow": {
+    "scroll": 390,
+    "inner": 390
+  },
+  "failures": []
+}
